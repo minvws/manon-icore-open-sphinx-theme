@@ -1,0 +1,50 @@
+publiccodeYmlVersion: "0.8"
+name: Sphinx iCore Open Theme
+url: https://github.com/minvws/manon-icore-open-sphinx-theme
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - web
+
+categories:
+  - design-system
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Sphinx iCore Open Theme
+    shortDescription: >-
+      A clean, responsive and configurable Sphinx documentation theme built with
+      the Manon design framework.
+    longDescription: |
+      The Sphinx iCore Open Theme is a visually clean, responsive and
+      configurable theme for the Sphinx documentation generator, built with the
+      Manon design framework using the icore-open theme. It is part of the iCore
+      Manon Sphinx theme collection and provides a modern and accessible
+      documentation experience. The logo, logo text, slogan, home link and the
+      copyright and privacy links in the footer can be configured through the
+      Sphinx theme options, and custom CSS stylesheets can be added for further
+      styling.
+    features:
+      - Clean and modern design based on the Manon design framework
+      - Built with accessibility best practices in mind
+      - Configurable theme options for logo, slogan, home link and footer
+      - Support for custom CSS stylesheet overrides
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en

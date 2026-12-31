@@ -55,6 +55,11 @@ export default defineConfig({
           dest: "img",
           rename: { stripBase: 6 },
         },
+        {
+          src: "node_modules/@minvws/manon-themes/LICENSES/*",
+          dest: "licenses",
+          rename: { stripBase: true },
+        },
       ],
     }),
   ],
